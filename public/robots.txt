@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://starpunitsuper5-eng.github.io/freefire-esports/sitemap.xml
