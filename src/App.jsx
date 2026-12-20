@@ -211,13 +211,14 @@ export default function App() {
             gap: '0.8rem',
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
             <Flame size={16} color="#ff5500" />
             <strong style={{ color: 'var(--text-main)' }}>FFWS // BOOYAH ARENA</strong>
             <span>• Free Fire Esports Hub 2026</span>
           </div>
-          <div>
-            Mobile-Only Fair Play • 12-Team Battle Royale &amp; 4v4 Clash Squad Format
+          <div style={{ color: 'var(--text-muted)' }}>
+            Created by <strong style={{ color: 'var(--gold)' }}>Mrinal Krishna Nath</strong> •
+            Mobile-Only Fair Play
           </div>
         </div>
       </footer>

@@ -22,6 +22,16 @@ export default function HeroBanner({
                 <span className="pulse-dot" />
                 MATCHDAY 2 LIVE
               </span>
+              <span
+                className="tag-chip"
+                style={{
+                  background: 'rgba(255, 85, 0, 0.14)',
+                  borderColor: 'rgba(255, 85, 0, 0.4)',
+                  color: '#ff944d',
+                }}
+              >
+                Created by Mrinal Krishna Nath
+              </span>
             </div>
             <h1 className="hero-title display-font">
               DROP. CLASH. CLAIM THE <span>BOOYAH!</span>
